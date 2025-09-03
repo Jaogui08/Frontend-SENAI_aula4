@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Raleway', sans-serif;
+}
+
+body{
+    background-color: #2c314f;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.5rem;
+    background-color: #2c314f;
+    color: #fdfcfd;
+    padding: 30px;
+    padding-left: 20px;
+    align-items: center;
+}
+
+ul{
+    display: flex;
+    white-space: nowrap;
+    align-self: center;
+    margin-right: 1000px;
+    gap: 40px;
+    font-size: 25px;
+    list-style: none;
+}
+
+section{
+    display: flex;
+    justify-content: left;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.logo{
+    display: flex;
+    margin-left: 40px;
+}
+
+.textoLogo{
+    white-space: nowrap;
+    display: flex;
+    justify-self: space-around;
+    padding-left: 10px;
+    padding-top: 10px;
+    padding-right: 170px;
+    font-size: 30px;
+}
+
+.homeSpan{
+    text-decoration: underline;
+    text-decoration-color: #ffb179;
+    text-decoration-thickness: 3px;
+}
+
+.login{
+    color: #ffb179;
+    padding-left: 170px;
+}
+
+.signup{
+    color: #2c314f;
+    padding-left: 20px;
+}
+
+.signSpan{
+    background-color: #ffb179;
+    padding: 9px;
+    border-radius: 10px;
+    border-width: 9px;
+}
+
+.titulo{
+    font-size: 80px;
+    color: #ffb179;
+    padding-left: 45px;
+    padding-top: 10px;
+}
+
+.worldSpan{
+    background-color: #fdfcfd;
+    color: #2c314f;
+}
+
+.subtitulo{
+    font-size: 1.3rem;
+    color: #fdfcfd;
+    padding-left: 45px;
+    padding-top: 5px;
+}
+
+.subtitulo2{
+    font: 1rem;
+    color: #fdfcfd;
+    padding-left: 45px;
+    padding-top: 120px;
+}
+
+.app{
+    background-color: #FDFCFD;
+    color: black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+    width: 170px;
+    padding-right: 5px;
+    border-radius: 10px;
+    gap: 2px;
+    font-size: 14px;
+    float: right;
+    margin-right: 54px;
+    margin-top: 5px;
+}
+
+.play{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+    width: 170px;
+    padding-right: 5px;
+    border-radius: 10px;
+    gap: 2px;
+    font-size: 14px;
+    float: right;
+    margin-right: 15px;
+    margin-top: 5px;
+}
+
+.imagem{
+    width: 600px;
+    margin-right: 20px;
+    padding-top: 5px;
+}
